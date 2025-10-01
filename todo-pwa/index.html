@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo List PWA</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="theme-color" content="#4CAF50" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Todo List</h1>
+
+      <form id="todoForm">
+        <input type="text" id="title" placeholder="Task Title" required />
+        <div class="date-time">
+          <input
+            type="number"
+            id="day"
+            placeholder="Day"
+            min="1"
+            max="31"
+            required
+          />
+          <input
+            type="number"
+            id="month"
+            placeholder="Month"
+            min="1"
+            max="12"
+            required
+          />
+          <input type="number" id="year" placeholder="Year" required />
+          <input
+            type="number"
+            id="hours"
+            placeholder="Hour"
+            min="0"
+            max="23"
+            required
+          />
+          <input
+            type="number"
+            id="minutes"
+            placeholder="Minute"
+            min="0"
+            max="59"
+            required
+          />
+        </div>
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul id="todoList"></ul>
+    </div>
+
+    <script src="https://unpkg.com/idb@7/build/umd.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
